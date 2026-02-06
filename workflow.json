@@ -1,0 +1,93 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Banking Request",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "budget_guardian_agent",
+      "type": "Agent",
+      "label": "Budget Guardian Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6985a4983b50e9c8d7d7e917"
+    },
+    {
+      "id": "fraud_sentinel_agent",
+      "type": "Agent",
+      "label": "Fraud Sentinel Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6985a4ae8ce1fc653cfdee8f"
+    },
+    {
+      "id": "insights_generator_agent",
+      "type": "Agent",
+      "label": "Insights Generator Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6985a4c58ce1fc653cfdee92"
+    },
+    {
+      "id": "bill_reminder_agent",
+      "type": "Agent",
+      "label": "Bill Reminder Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6985a4e0f7f7d3ffa5d86680"
+    },
+    {
+      "id": "financial_coach_agent",
+      "type": "Agent",
+      "label": "Financial Coach Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6985a4fb3b50e9c8d7d7e91c"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Banking Response",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "budget_guardian_agent"
+    },
+    {
+      "source": "input_node",
+      "target": "fraud_sentinel_agent"
+    },
+    {
+      "source": "input_node",
+      "target": "insights_generator_agent"
+    },
+    {
+      "source": "input_node",
+      "target": "bill_reminder_agent"
+    },
+    {
+      "source": "input_node",
+      "target": "financial_coach_agent"
+    },
+    {
+      "source": "budget_guardian_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "fraud_sentinel_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "insights_generator_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "bill_reminder_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "financial_coach_agent",
+      "target": "output_node"
+    }
+  ]
+}

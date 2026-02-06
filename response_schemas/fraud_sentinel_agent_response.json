@@ -1,0 +1,173 @@
+{
+  "agent_name": "Fraud Sentinel Agent",
+  "agent_id": "6985a4ae8ce1fc653cfdee8f",
+  "agent_purpose": "fraud_detection",
+  "description": "Monitors transaction patterns to detect potential fraud",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "overall_risk_level": "string",
+      "transactions_analyzed": "number",
+      "suspicious_transactions": "number",
+      "flagged_transactions": [
+        {
+          "transaction_id": "string",
+          "date": "string",
+          "amount": "number",
+          "merchant": "string",
+          "location": "string",
+          "risk_score": "number",
+          "risk_level": "string",
+          "anomaly_type": [
+            "string"
+          ],
+          "reason": "string"
+        }
+      ],
+      "pattern_analysis": {
+        "unusual_locations": "number",
+        "unusual_amounts": "number",
+        "unusual_frequency": "number",
+        "unusual_merchants": "number"
+      },
+      "recommendations": [
+        {
+          "action": "string",
+          "priority": "string"
+        }
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "overall_risk_level": "medium",
+      "transactions_analyzed": 4,
+      "suspicious_transactions": 2,
+      "flagged_transactions": [
+        {
+          "transaction_id": "TXN002",
+          "date": "2023-10-23",
+          "amount": 1500,
+          "merchant": "Electronics Store",
+          "location": "Los Angeles",
+          "risk_score": 75,
+          "risk_level": "high",
+          "anomaly_type": [
+            "unusual_location",
+            "unusual_amount"
+          ],
+          "reason": "Large purchase amount at an unusual location."
+        },
+        {
+          "transaction_id": "TXN003",
+          "date": "2023-10-24",
+          "amount": 89.99,
+          "merchant": "Unfamiliar Merchant",
+          "location": "Miami",
+          "risk_score": 65,
+          "risk_level": "medium",
+          "anomaly_type": [
+            "unusual_location",
+            "unusual_merchant"
+          ],
+          "reason": "Transaction at an unfamiliar merchant in an unusual location."
+        }
+      ],
+      "pattern_analysis": {
+        "unusual_locations": 2,
+        "unusual_amounts": 1,
+        "unusual_frequency": 0,
+        "unusual_merchants": 1
+      },
+      "recommendations": [
+        {
+          "action": "Verify the $1500 electronics purchase in Los Angeles with the cardholder.",
+          "priority": "urgent"
+        },
+        {
+          "action": "Monitor future transactions for patterns that correspond to unusual locations.",
+          "priority": "medium"
+        },
+        {
+          "action": "Contact the bank immediately if any further unfamiliar transactions occur.",
+          "priority": "high"
+        }
+      ]
+    },
+    "metadata": {
+      "agent_name": "Fraud Sentinel Agent",
+      "timestamp": "2023-10-25T14:30:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T08:25:04.990980",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "overall_risk_level": "medium",
+      "transactions_analyzed": 4,
+      "suspicious_transactions": 2,
+      "flagged_transactions": [
+        {
+          "transaction_id": "TXN002",
+          "date": "2023-10-23",
+          "amount": 1500,
+          "merchant": "Electronics Store",
+          "location": "Los Angeles",
+          "risk_score": 75,
+          "risk_level": "high",
+          "anomaly_type": [
+            "unusual_location",
+            "unusual_amount"
+          ],
+          "reason": "Large purchase amount at an unusual location."
+        },
+        {
+          "transaction_id": "TXN003",
+          "date": "2023-10-24",
+          "amount": 89.99,
+          "merchant": "Unfamiliar Merchant",
+          "location": "Miami",
+          "risk_score": 65,
+          "risk_level": "medium",
+          "anomaly_type": [
+            "unusual_location",
+            "unusual_merchant"
+          ],
+          "reason": "Transaction at an unfamiliar merchant in an unusual location."
+        }
+      ],
+      "pattern_analysis": {
+        "unusual_locations": 2,
+        "unusual_amounts": 1,
+        "unusual_frequency": 0,
+        "unusual_merchants": 1
+      },
+      "recommendations": [
+        {
+          "action": "Verify the $1500 electronics purchase in Los Angeles with the cardholder.",
+          "priority": "urgent"
+        },
+        {
+          "action": "Monitor future transactions for patterns that correspond to unusual locations.",
+          "priority": "medium"
+        },
+        {
+          "action": "Contact the bank immediately if any further unfamiliar transactions occur.",
+          "priority": "high"
+        }
+      ]
+    },
+    "metadata": {
+      "agent_name": "Fraud Sentinel Agent",
+      "timestamp": "2023-10-25T14:30:00Z"
+    }
+  },
+  "test_passed": true
+}

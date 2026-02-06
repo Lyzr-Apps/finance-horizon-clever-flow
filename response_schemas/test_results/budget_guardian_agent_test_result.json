@@ -1,0 +1,59 @@
+{
+  "agent_name": "Budget Guardian Agent",
+  "agent_id": "6985a4983b50e9c8d7d7e917",
+  "test_message": "I have a $500 food budget and spent $460 so far this month. Also have $1000 transportation budget with $850 spent. Check my budget status.",
+  "expected_purpose": "Budget analysis and alerts",
+  "timestamp": "2026-02-06T08:25:00.694759",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "budget_summary": {
+        "total_budget": 1500,
+        "total_spent": 1310,
+        "total_remaining": 190,
+        "utilization_percentage": 87.33
+      },
+      "category_breakdown": [
+        {
+          "category": "Food",
+          "budget_limit": 500,
+          "amount_spent": 460,
+          "amount_remaining": 40,
+          "utilization_percentage": 92,
+          "alert_level": "warning"
+        },
+        {
+          "category": "Transportation",
+          "budget_limit": 1000,
+          "amount_spent": 850,
+          "amount_remaining": 150,
+          "utilization_percentage": 85,
+          "alert_level": "warning"
+        }
+      ],
+      "alerts": [
+        {
+          "category": "Food",
+          "message": "Your food spending is at 92% of the budget. Consider limiting expenditures in this category.",
+          "severity": "warning"
+        },
+        {
+          "category": "Transportation",
+          "message": "Your transportation spending is at 85% of the budget. Be cautious with further spending.",
+          "severity": "warning"
+        }
+      ],
+      "recommendations": [
+        "Review and plan your food purchases to avoid exceeding your budget.",
+        "Consider using alternative transportation options, like carpooling, to reduce costs."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Budget Guardian Agent",
+      "timestamp": "2023-10-03T15:00:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"budget_summary\": {\n      \"total_budget\": 1500,\n      \"total_spent\": 1310,\n      \"total_remaining\": 190,\n      \"utilization_percentage\": 87.33\n    },\n    \"category_breakdown\": [\n      {\n        \"category\": \"Food\",\n        \"budget_limit\": 500,\n        \"amount_spent\": 460,\n        \"amount_remaining\": 40,\n        \"utilization_percentage\": 92,\n        \"alert_level\": \"warning\"\n      },\n      {\n        \"category\": \"Transportation\",\n        \"budget_limit\": 1000,\n        \"amount_spent\": 850,\n        \"amount_remaining\": 150,\n        \"utilization_percentage\": 85,\n        \"alert_level\": \"warning\"\n      }\n    ],\n    \"alerts\": [\n      {\n        \"category\": \"Food\",\n        \"message\": \"Your food spending is at 92% of the budget. Consider limiting expenditures in this category.\",\n        \"severity\": \"warning\"\n      },\n      {\n        \"category\": \"Transportation\",\n        \"message\": \"Your transportation spending is at 85% of the budget. Be cautious with further spending.\",\n        \"severity\": \"warning\"\n      }\n    ],\n    \"recommendations\": [\n      \"Review and plan your food purchases to avoid exceeding your budget.\",\n      \"Consider using alternative transportation options, like carpooling, to reduce costs.\"\n    ]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Budget Guardian Agent\",\n    \"timestamp\": \"2023-10-03T15:00:00Z\"\n  }\n}"
+}

@@ -1,0 +1,261 @@
+{
+  "agent_name": "Insights Generator Agent",
+  "agent_id": "6985a4c58ce1fc653cfdee92",
+  "agent_purpose": "financial_insights",
+  "description": "Analyzes historical spending data and generates comprehensive financial reports",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "report_period": {
+        "start_date": "string",
+        "end_date": "string",
+        "total_days": "number"
+      },
+      "spending_summary": {
+        "total_spending": "number",
+        "average_daily_spending": "number",
+        "transaction_count": "number",
+        "unique_merchants": "number"
+      },
+      "category_breakdown": [
+        {
+          "category": "string",
+          "amount": "number",
+          "percentage": "number",
+          "transaction_count": "number",
+          "trend": "string"
+        }
+      ],
+      "trends": {
+        "month_over_month_change": "number",
+        "year_over_year_change": "null",
+        "spending_trajectory": "string"
+      },
+      "comparisons": {
+        "vs_previous_period": {
+          "difference_amount": "number",
+          "difference_percentage": "number",
+          "categories_increased": [
+            "string"
+          ],
+          "categories_decreased": [
+            "string"
+          ]
+        }
+      },
+      "top_merchants": [
+        {
+          "merchant": "string",
+          "total_spent": "number",
+          "transaction_count": "number"
+        }
+      ],
+      "insights": [
+        "string"
+      ],
+      "recommendations": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "report_period": {
+        "start_date": "2023-09-21",
+        "end_date": "2023-10-21",
+        "total_days": 30
+      },
+      "spending_summary": {
+        "total_spending": 2650,
+        "average_daily_spending": 88.33,
+        "transaction_count": 40,
+        "unique_merchants": 15
+      },
+      "category_breakdown": [
+        {
+          "category": "Dining",
+          "amount": 1200,
+          "percentage": 45.28,
+          "transaction_count": 12,
+          "trend": "increasing"
+        },
+        {
+          "category": "Transportation",
+          "amount": 800,
+          "percentage": 30.19,
+          "transaction_count": 10,
+          "trend": "increasing"
+        },
+        {
+          "category": "Shopping",
+          "amount": 450,
+          "percentage": 16.98,
+          "transaction_count": 8,
+          "trend": "decreasing"
+        },
+        {
+          "category": "Entertainment",
+          "amount": 200,
+          "percentage": 7.55,
+          "transaction_count": 10,
+          "trend": "increasing"
+        }
+      ],
+      "trends": {
+        "month_over_month_change": 18.56,
+        "year_over_year_change": null,
+        "spending_trajectory": "increasing"
+      },
+      "comparisons": {
+        "vs_previous_period": {
+          "difference_amount": 250,
+          "difference_percentage": 10.42,
+          "categories_increased": [
+            "Dining",
+            "Transportation",
+            "Entertainment"
+          ],
+          "categories_decreased": [
+            "Shopping"
+          ]
+        }
+      },
+      "top_merchants": [
+        {
+          "merchant": "Restaurant A",
+          "total_spent": 300,
+          "transaction_count": 3
+        },
+        {
+          "merchant": "Transport Co",
+          "total_spent": 250,
+          "transaction_count": 4
+        },
+        {
+          "merchant": "Retail Planet",
+          "total_spent": 200,
+          "transaction_count": 2
+        }
+      ],
+      "insights": [
+        "Dining expenses have increased significantly this month compared to the last month.",
+        "There is a notable increase in transportation costs, which may indicate a change in commuting patterns.",
+        "Entertainment spending is up, suggesting a trend towards more leisure activities."
+      ],
+      "recommendations": [
+        "Consider reviewing dining expenditures to identify savings opportunities.",
+        "Explore alternative transportation methods to optimize costs.",
+        "Monitor entertainment activities to ensure they align with budget goals."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Insights Generator Agent",
+      "timestamp": "2023-10-21T15:30:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T08:25:12.520710",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "report_period": {
+        "start_date": "2023-09-21",
+        "end_date": "2023-10-21",
+        "total_days": 30
+      },
+      "spending_summary": {
+        "total_spending": 2650,
+        "average_daily_spending": 88.33,
+        "transaction_count": 40,
+        "unique_merchants": 15
+      },
+      "category_breakdown": [
+        {
+          "category": "Dining",
+          "amount": 1200,
+          "percentage": 45.28,
+          "transaction_count": 12,
+          "trend": "increasing"
+        },
+        {
+          "category": "Transportation",
+          "amount": 800,
+          "percentage": 30.19,
+          "transaction_count": 10,
+          "trend": "increasing"
+        },
+        {
+          "category": "Shopping",
+          "amount": 450,
+          "percentage": 16.98,
+          "transaction_count": 8,
+          "trend": "decreasing"
+        },
+        {
+          "category": "Entertainment",
+          "amount": 200,
+          "percentage": 7.55,
+          "transaction_count": 10,
+          "trend": "increasing"
+        }
+      ],
+      "trends": {
+        "month_over_month_change": 18.56,
+        "year_over_year_change": null,
+        "spending_trajectory": "increasing"
+      },
+      "comparisons": {
+        "vs_previous_period": {
+          "difference_amount": 250,
+          "difference_percentage": 10.42,
+          "categories_increased": [
+            "Dining",
+            "Transportation",
+            "Entertainment"
+          ],
+          "categories_decreased": [
+            "Shopping"
+          ]
+        }
+      },
+      "top_merchants": [
+        {
+          "merchant": "Restaurant A",
+          "total_spent": 300,
+          "transaction_count": 3
+        },
+        {
+          "merchant": "Transport Co",
+          "total_spent": 250,
+          "transaction_count": 4
+        },
+        {
+          "merchant": "Retail Planet",
+          "total_spent": 200,
+          "transaction_count": 2
+        }
+      ],
+      "insights": [
+        "Dining expenses have increased significantly this month compared to the last month.",
+        "There is a notable increase in transportation costs, which may indicate a change in commuting patterns.",
+        "Entertainment spending is up, suggesting a trend towards more leisure activities."
+      ],
+      "recommendations": [
+        "Consider reviewing dining expenditures to identify savings opportunities.",
+        "Explore alternative transportation methods to optimize costs.",
+        "Monitor entertainment activities to ensure they align with budget goals."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Insights Generator Agent",
+      "timestamp": "2023-10-21T15:30:00Z"
+    }
+  },
+  "test_passed": true
+}

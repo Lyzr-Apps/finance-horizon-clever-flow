@@ -1,0 +1,90 @@
+{
+  "agent_name": "Financial Coach Agent",
+  "agent_id": "6985a4fb3b50e9c8d7d7e91c",
+  "test_message": "I'm spending $1200/month on dining out, have $5000 in savings, making $4500/month, and want to save for a $15000 emergency fund. Give me financial tips.",
+  "expected_purpose": "Financial education and coaching",
+  "timestamp": "2026-02-06T08:25:33.481549",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "financial_health_score": {
+        "overall_score": 70,
+        "rating": "fair",
+        "factors": [
+          {
+            "category": "spending management",
+            "score": 60,
+            "status": "fair"
+          },
+          {
+            "category": "savings discipline",
+            "score": 75,
+            "status": "good"
+          },
+          {
+            "category": "income allocation",
+            "score": 65,
+            "status": "fair"
+          }
+        ]
+      },
+      "spending_analysis": {
+        "spending_personality": "Social Spender",
+        "strengths": [
+          "Regular income",
+          "Existing savings"
+        ],
+        "areas_for_improvement": [
+          "High dining expenses",
+          "Limited leftover for savings"
+        ]
+      },
+      "savings_progress": {
+        "current_savings": 5000,
+        "savings_goal": 15000,
+        "progress_percentage": 33.33,
+        "projected_goal_date": "2025-07-01",
+        "monthly_savings_rate": 500
+      },
+      "personalized_tips": [
+        {
+          "category": "Budgeting",
+          "tip": "Reduce dining out to $600/month and redirect the saved $600 towards your emergency fund.",
+          "difficulty": "moderate",
+          "potential_impact": "high",
+          "action_steps": [
+            "Track dining expenditures weekly",
+            "Set a monthly dining budget and stick to it",
+            "Explore cooking at home as a fun activity"
+          ]
+        }
+      ],
+      "educational_content": [
+        {
+          "topic": "Budgeting Basics",
+          "content": "Learn the foundational steps to create a budget that works for your lifestyle.",
+          "learning_level": "beginner",
+          "resources": [
+            "https://www.investopedia.com/articles/pf/12/budgeting-basics.asp",
+            "Book: 'The Total Money Makeover' by Dave Ramsey"
+          ]
+        }
+      ],
+      "goal_recommendations": [
+        {
+          "goal": "Emergency Fund Completion",
+          "target_amount": 15000,
+          "suggested_timeline": "2 years",
+          "monthly_contribution": 500
+        }
+      ]
+    },
+    "metadata": {
+      "agent_name": "Financial Coach Agent",
+      "timestamp": "2023-11-27T13:25:47Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"financial_health_score\": {\n      \"overall_score\": 70,\n      \"rating\": \"fair\",\n      \"factors\": [\n        {\n          \"category\": \"spending management\",\n          \"score\": 60,\n          \"status\": \"fair\"\n        },\n        {\n          \"category\": \"savings discipline\",\n          \"score\": 75,\n          \"status\": \"good\"\n        },\n        {\n          \"category\": \"income allocation\",\n          \"score\": 65,\n          \"status\": \"fair\"\n        }\n      ]\n    },\n    \"spending_analysis\": {\n      \"spending_personality\": \"Social Spender\",\n      \"strengths\": [\"Regular income\", \"Existing savings\"],\n      \"areas_for_improvement\": [\"High dining expenses\", \"Limited leftover for savings\"]\n    },\n    \"savings_progress\": {\n      \"current_savings\": 5000,\n      \"savings_goal\": 15000,\n      \"progress_percentage\": 33.33,\n      \"projected_goal_date\": \"2025-07-01\",\n      \"monthly_savings_rate\": 500\n    },\n    \"personalized_tips\": [\n      {\n        \"category\": \"Budgeting\",\n        \"tip\": \"Reduce dining out to $600/month and redirect the saved $600 towards your emergency fund.\",\n        \"difficulty\": \"moderate\",\n        \"potential_impact\": \"high\",\n        \"action_steps\": [\n          \"Track dining expenditures weekly\",\n          \"Set a monthly dining budget and stick to it\",\n          \"Explore cooking at home as a fun activity\"\n        ]\n      }\n    ],\n    \"educational_content\": [\n      {\n        \"topic\": \"Budgeting Basics\",\n        \"content\": \"Learn the foundational steps to create a budget that works for your lifestyle.\",\n        \"learning_level\": \"beginner\",\n        \"resources\": [\n          \"https://www.investopedia.com/articles/pf/12/budgeting-basics.asp\",\n          \"Book: 'The Total Money Makeover' by Dave Ramsey\"\n        ]\n      }\n    ],\n    \"goal_recommendations\": [\n      {\n        \"goal\": \"Emergency Fund Completion\",\n        \"target_amount\": 15000,\n        \"suggested_timeline\": \"2 years\",\n        \"monthly_contribution\": 500\n      }\n    ]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Financial Coach Agent\",\n    \"timestamp\": \"2023-11-27T13:25:47Z\"\n  }\n}"
+}

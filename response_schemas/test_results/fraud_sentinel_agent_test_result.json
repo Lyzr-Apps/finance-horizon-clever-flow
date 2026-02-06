@@ -1,0 +1,72 @@
+{
+  "agent_name": "Fraud Sentinel Agent",
+  "agent_id": "6985a4ae8ce1fc653cfdee8f",
+  "test_message": "Analyze these transactions: $45 grocery store in New York on Monday, $1500 electronics store in Los Angeles same day, $89.99 unfamiliar merchant in Miami next day, $12 coffee shop in New York today.",
+  "expected_purpose": "Fraud detection and pattern analysis",
+  "timestamp": "2026-02-06T08:25:04.990442",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "overall_risk_level": "medium",
+      "transactions_analyzed": 4,
+      "suspicious_transactions": 2,
+      "flagged_transactions": [
+        {
+          "transaction_id": "TXN002",
+          "date": "2023-10-23",
+          "amount": 1500,
+          "merchant": "Electronics Store",
+          "location": "Los Angeles",
+          "risk_score": 75,
+          "risk_level": "high",
+          "anomaly_type": [
+            "unusual_location",
+            "unusual_amount"
+          ],
+          "reason": "Large purchase amount at an unusual location."
+        },
+        {
+          "transaction_id": "TXN003",
+          "date": "2023-10-24",
+          "amount": 89.99,
+          "merchant": "Unfamiliar Merchant",
+          "location": "Miami",
+          "risk_score": 65,
+          "risk_level": "medium",
+          "anomaly_type": [
+            "unusual_location",
+            "unusual_merchant"
+          ],
+          "reason": "Transaction at an unfamiliar merchant in an unusual location."
+        }
+      ],
+      "pattern_analysis": {
+        "unusual_locations": 2,
+        "unusual_amounts": 1,
+        "unusual_frequency": 0,
+        "unusual_merchants": 1
+      },
+      "recommendations": [
+        {
+          "action": "Verify the $1500 electronics purchase in Los Angeles with the cardholder.",
+          "priority": "urgent"
+        },
+        {
+          "action": "Monitor future transactions for patterns that correspond to unusual locations.",
+          "priority": "medium"
+        },
+        {
+          "action": "Contact the bank immediately if any further unfamiliar transactions occur.",
+          "priority": "high"
+        }
+      ]
+    },
+    "metadata": {
+      "agent_name": "Fraud Sentinel Agent",
+      "timestamp": "2023-10-25T14:30:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"overall_risk_level\": \"medium\",\n    \"transactions_analyzed\": 4,\n    \"suspicious_transactions\": 2,\n    \"flagged_transactions\": [\n      {\n        \"transaction_id\": \"TXN002\",\n        \"date\": \"2023-10-23\",\n        \"amount\": 1500,\n        \"merchant\": \"Electronics Store\",\n        \"location\": \"Los Angeles\",\n        \"risk_score\": 75,\n        \"risk_level\": \"high\",\n        \"anomaly_type\": [\"unusual_location\", \"unusual_amount\"],\n        \"reason\": \"Large purchase amount at an unusual location.\"\n      },\n      {\n        \"transaction_id\": \"TXN003\",\n        \"date\": \"2023-10-24\",\n        \"amount\": 89.99,\n        \"merchant\": \"Unfamiliar Merchant\",\n        \"location\": \"Miami\",\n        \"risk_score\": 65,\n        \"risk_level\": \"medium\",\n        \"anomaly_type\": [\"unusual_location\", \"unusual_merchant\"],\n        \"reason\": \"Transaction at an unfamiliar merchant in an unusual location.\"\n      }\n    ],\n    \"pattern_analysis\": {\n      \"unusual_locations\": 2,\n      \"unusual_amounts\": 1,\n      \"unusual_frequency\": 0,\n      \"unusual_merchants\": 1\n    },\n    \"recommendations\": [\n      {\n        \"action\": \"Verify the $1500 electronics purchase in Los Angeles with the cardholder.\",\n        \"priority\": \"urgent\"\n      },\n      {\n        \"action\": \"Monitor future transactions for patterns that correspond to unusual locations.\",\n        \"priority\": \"medium\"\n      },\n      {\n        \"action\": \"Contact the bank immediately if any further unfamiliar transactions occur.\",\n        \"priority\": \"high\"\n      }\n    ]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Fraud Sentinel Agent\",\n    \"timestamp\": \"2023-10-25T14:30:00Z\"\n  }\n}"
+}

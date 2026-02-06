@@ -1,0 +1,43 @@
+{
+  "workflow_type": "multiple_independent_agents",
+  "total_agents": 5,
+  "agents": [
+    {
+      "name": "Budget Guardian Agent",
+      "agent_id": "6985a4983b50e9c8d7d7e917",
+      "type": "independent",
+      "purpose": "budget_analysis",
+      "trigger": "Check Budget Status on Budget Planner"
+    },
+    {
+      "name": "Fraud Sentinel Agent",
+      "agent_id": "6985a4ae8ce1fc653cfdee8f",
+      "type": "independent",
+      "purpose": "fraud_detection",
+      "trigger": "Analyze Transactions on Transactions Section"
+    },
+    {
+      "name": "Insights Generator Agent",
+      "agent_id": "6985a4c58ce1fc653cfdee92",
+      "type": "independent",
+      "purpose": "financial_insights",
+      "trigger": "Generate Report on Dashboard"
+    },
+    {
+      "name": "Bill Reminder Agent",
+      "agent_id": "6985a4e0f7f7d3ffa5d86680",
+      "type": "independent",
+      "purpose": "bill_management",
+      "trigger": "Set Reminder on Payments & Transfers"
+    },
+    {
+      "name": "Financial Coach Agent",
+      "agent_id": "6985a4fb3b50e9c8d7d7e91c",
+      "type": "independent",
+      "purpose": "financial_coaching",
+      "trigger": "Get Financial Tips on Help & Support"
+    }
+  ],
+  "created_at": "2026-02-06T00:00:00Z",
+  "status": "complete"
+}

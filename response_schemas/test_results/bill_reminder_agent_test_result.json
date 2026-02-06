@@ -1,0 +1,136 @@
+{
+  "agent_name": "Bill Reminder Agent",
+  "agent_id": "6985a4e0f7f7d3ffa5d86680",
+  "test_message": "Set reminders for: Rent $1800 due March 1st, Electric $120 due March 5th, Internet $80 due March 10th, Credit Card $450 due March 15th. Current balance is $3500.",
+  "expected_purpose": "Bill management and payment timing",
+  "timestamp": "2026-02-06T08:25:27.125698",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "upcoming_bills": [
+        {
+          "bill_id": "1",
+          "payee": "Rent",
+          "amount": 1800,
+          "due_date": "2024-03-01",
+          "days_until_due": 8,
+          "status": "due_soon",
+          "category": "Housing",
+          "auto_pay_enabled": false
+        },
+        {
+          "bill_id": "2",
+          "payee": "Electric",
+          "amount": 120,
+          "due_date": "2024-03-05",
+          "days_until_due": 12,
+          "status": "upcoming",
+          "category": "Utilities",
+          "auto_pay_enabled": false
+        },
+        {
+          "bill_id": "3",
+          "payee": "Internet",
+          "amount": 80,
+          "due_date": "2024-03-10",
+          "days_until_due": 17,
+          "status": "upcoming",
+          "category": "Utilities",
+          "auto_pay_enabled": false
+        },
+        {
+          "bill_id": "4",
+          "payee": "Credit Card",
+          "amount": 450,
+          "due_date": "2024-03-15",
+          "days_until_due": 22,
+          "status": "upcoming",
+          "category": "Credit",
+          "auto_pay_enabled": false
+        }
+      ],
+      "payment_schedule": {
+        "total_bills": 4,
+        "total_amount_due": 2450,
+        "bills_due_this_week": 1,
+        "bills_due_this_month": 4
+      },
+      "cash_flow_analysis": {
+        "current_balance": 3500,
+        "projected_balance_after_bills": 1050,
+        "recommended_payment_order": [
+          {
+            "bill_id": "1",
+            "payee": "Rent",
+            "recommended_date": "2024-02-29",
+            "priority": "high",
+            "reason": "Rent is due soonest and is typically a high priority expense."
+          },
+          {
+            "bill_id": "2",
+            "payee": "Electric",
+            "recommended_date": "2024-03-04",
+            "priority": "medium",
+            "reason": "Ensure utilities are paid close to due date to maintain service."
+          },
+          {
+            "bill_id": "3",
+            "payee": "Internet",
+            "recommended_date": "2024-03-09",
+            "priority": "medium",
+            "reason": "Necessary for connectivity, pay before due date."
+          },
+          {
+            "bill_id": "4",
+            "payee": "Credit Card",
+            "recommended_date": "2024-03-14",
+            "priority": "low",
+            "reason": "Pay to avoid interest charges but manageable within budget."
+          }
+        ]
+      },
+      "reminders": [
+        {
+          "bill_id": "1",
+          "payee": "Rent",
+          "reminder_type": "due_soon",
+          "message": "Your rent is due soon. Please ensure payment by March 1st.",
+          "urgency": "high"
+        },
+        {
+          "bill_id": "2",
+          "payee": "Electric",
+          "reminder_type": "upcoming",
+          "message": "Your electric bill of $120 is due on March 5th.",
+          "urgency": "medium"
+        },
+        {
+          "bill_id": "3",
+          "payee": "Internet",
+          "reminder_type": "upcoming",
+          "message": "Your internet bill of $80 is due on March 10th.",
+          "urgency": "medium"
+        },
+        {
+          "bill_id": "4",
+          "payee": "Credit Card",
+          "reminder_type": "upcoming",
+          "message": "Your credit card payment of $450 is due on March 15th.",
+          "urgency": "low"
+        }
+      ],
+      "recommendations": [
+        "Ensure sufficient funds are available for rent on March 1st.",
+        "Consider setting up auto-pay for utilities to avoid missing due dates.",
+        "Review your cash flow monthly to plan accordingly."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Bill Reminder Agent",
+      "timestamp": "2024-02-22T08:00:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"upcoming_bills\": [\n      {\n        \"bill_id\": \"1\",\n        \"payee\": \"Rent\",\n        \"amount\": 1800,\n        \"due_date\": \"2024-03-01\",\n        \"days_until_due\": 8,\n        \"status\": \"due_soon\",\n        \"category\": \"Housing\",\n        \"auto_pay_enabled\": false\n      },\n      {\n        \"bill_id\": \"2\",\n        \"payee\": \"Electric\",\n        \"amount\": 120,\n        \"due_date\": \"2024-03-05\",\n        \"days_until_due\": 12,\n        \"status\": \"upcoming\",\n        \"category\": \"Utilities\",\n        \"auto_pay_enabled\": false\n      },\n      {\n        \"bill_id\": \"3\",\n        \"payee\": \"Internet\",\n        \"amount\": 80,\n        \"due_date\": \"2024-03-10\",\n        \"days_until_due\": 17,\n        \"status\": \"upcoming\",\n        \"category\": \"Utilities\",\n        \"auto_pay_enabled\": false\n      },\n      {\n        \"bill_id\": \"4\",\n        \"payee\": \"Credit Card\",\n        \"amount\": 450,\n        \"due_date\": \"2024-03-15\",\n        \"days_until_due\": 22,\n        \"status\": \"upcoming\",\n        \"category\": \"Credit\",\n        \"auto_pay_enabled\": false\n      }\n    ],\n    \"payment_schedule\": {\n      \"total_bills\": 4,\n      \"total_amount_due\": 2450,\n      \"bills_due_this_week\": 1,\n      \"bills_due_this_month\": 4\n    },\n    \"cash_flow_analysis\": {\n      \"current_balance\": 3500,\n      \"projected_balance_after_bills\": 1050,\n      \"recommended_payment_order\": [\n        {\n          \"bill_id\": \"1\",\n          \"payee\": \"Rent\",\n          \"recommended_date\": \"2024-02-29\",\n          \"priority\": \"high\",\n          \"reason\": \"Rent is due soonest and is typically a high priority expense.\"\n        },\n        {\n          \"bill_id\": \"2\",\n          \"payee\": \"Electric\",\n          \"recommended_date\": \"2024-03-04\",\n          \"priority\": \"medium\",\n          \"reason\": \"Ensure utilities are paid close to due date to maintain service.\"\n        },\n        {\n          \"bill_id\": \"3\",\n          \"payee\": \"Internet\",\n          \"recommended_date\": \"2024-03-09\",\n          \"priority\": \"medium\",\n          \"reason\": \"Necessary for connectivity, pay before due date.\"\n        },\n        {\n          \"bill_id\": \"4\",\n          \"payee\": \"Credit Card\",\n          \"recommended_date\": \"2024-03-14\",\n          \"priority\": \"low\",\n          \"reason\": \"Pay to avoid interest charges but manageable within budget.\"\n        }\n      ]\n    },\n    \"reminders\": [\n      {\n        \"bill_id\": \"1\",\n        \"payee\": \"Rent\",\n        \"reminder_type\": \"due_soon\",\n        \"message\": \"Your rent is due soon. Please ensure payment by March 1st.\",\n        \"urgency\": \"high\"\n      },\n      {\n        \"bill_id\": \"2\",\n        \"payee\": \"Electric\",\n        \"reminder_type\": \"upcoming\",\n        \"message\": \"Your electric bill of $120 is due on March 5th.\",\n        \"urgency\": \"medium\"\n      },\n      {\n        \"bill_id\": \"3\",\n        \"payee\": \"Internet\",\n        \"reminder_type\": \"upcoming\",\n        \"message\": \"Your internet bill of $80 is due on March 10th.\",\n        \"urgency\": \"medium\"\n      },\n      {\n        \"bill_id\": \"4\",\n        \"payee\": \"Credit Card\",\n        \"reminder_type\": \"upcoming\",\n        \"message\": \"Your credit card payment of $450 is due on March 15th.\",\n        \"urgency\": \"low\"\n      }\n    ],\n    \"recommendations\": [\n      \"Ensure sufficient funds are available for rent on March 1st.\",\n      \"Consider setting up auto-pay for utilities to avoid missing due dates.\",\n      \"Review your cash flow monthly to plan accordingly.\"\n    ]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Bill Reminder Agent\",\n    \"timestamp\": \"2024-02-22T08:00:00Z\"\n  }\n}"
+}

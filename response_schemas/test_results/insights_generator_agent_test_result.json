@@ -1,0 +1,106 @@
+{
+  "agent_name": "Insights Generator Agent",
+  "agent_id": "6985a4c58ce1fc653cfdee92",
+  "test_message": "Generate a spending report for my last 30 days: $1200 on dining, $800 on transportation, $450 on shopping, $200 on entertainment. Last month was $800 dining, $750 transport, $500 shopping, $150 entertainment.",
+  "expected_purpose": "Financial insights and reporting",
+  "timestamp": "2026-02-06T08:25:12.520058",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "report_period": {
+        "start_date": "2023-09-21",
+        "end_date": "2023-10-21",
+        "total_days": 30
+      },
+      "spending_summary": {
+        "total_spending": 2650,
+        "average_daily_spending": 88.33,
+        "transaction_count": 40,
+        "unique_merchants": 15
+      },
+      "category_breakdown": [
+        {
+          "category": "Dining",
+          "amount": 1200,
+          "percentage": 45.28,
+          "transaction_count": 12,
+          "trend": "increasing"
+        },
+        {
+          "category": "Transportation",
+          "amount": 800,
+          "percentage": 30.19,
+          "transaction_count": 10,
+          "trend": "increasing"
+        },
+        {
+          "category": "Shopping",
+          "amount": 450,
+          "percentage": 16.98,
+          "transaction_count": 8,
+          "trend": "decreasing"
+        },
+        {
+          "category": "Entertainment",
+          "amount": 200,
+          "percentage": 7.55,
+          "transaction_count": 10,
+          "trend": "increasing"
+        }
+      ],
+      "trends": {
+        "month_over_month_change": 18.56,
+        "year_over_year_change": null,
+        "spending_trajectory": "increasing"
+      },
+      "comparisons": {
+        "vs_previous_period": {
+          "difference_amount": 250,
+          "difference_percentage": 10.42,
+          "categories_increased": [
+            "Dining",
+            "Transportation",
+            "Entertainment"
+          ],
+          "categories_decreased": [
+            "Shopping"
+          ]
+        }
+      },
+      "top_merchants": [
+        {
+          "merchant": "Restaurant A",
+          "total_spent": 300,
+          "transaction_count": 3
+        },
+        {
+          "merchant": "Transport Co",
+          "total_spent": 250,
+          "transaction_count": 4
+        },
+        {
+          "merchant": "Retail Planet",
+          "total_spent": 200,
+          "transaction_count": 2
+        }
+      ],
+      "insights": [
+        "Dining expenses have increased significantly this month compared to the last month.",
+        "There is a notable increase in transportation costs, which may indicate a change in commuting patterns.",
+        "Entertainment spending is up, suggesting a trend towards more leisure activities."
+      ],
+      "recommendations": [
+        "Consider reviewing dining expenditures to identify savings opportunities.",
+        "Explore alternative transportation methods to optimize costs.",
+        "Monitor entertainment activities to ensure they align with budget goals."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Insights Generator Agent",
+      "timestamp": "2023-10-21T15:30:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"report_period\": {\n      \"start_date\": \"2023-09-21\",\n      \"end_date\": \"2023-10-21\",\n      \"total_days\": 30\n    },\n    \"spending_summary\": {\n      \"total_spending\": 2650,\n      \"average_daily_spending\": 88.33,\n      \"transaction_count\": 40,\n      \"unique_merchants\": 15\n    },\n    \"category_breakdown\": [\n      {\n        \"category\": \"Dining\",\n        \"amount\": 1200,\n        \"percentage\": 45.28,\n        \"transaction_count\": 12,\n        \"trend\": \"increasing\"\n      },\n      {\n        \"category\": \"Transportation\",\n        \"amount\": 800,\n        \"percentage\": 30.19,\n        \"transaction_count\": 10,\n        \"trend\": \"increasing\"\n      },\n      {\n        \"category\": \"Shopping\",\n        \"amount\": 450,\n        \"percentage\": 16.98,\n        \"transaction_count\": 8,\n        \"trend\": \"decreasing\"\n      },\n      {\n        \"category\": \"Entertainment\",\n        \"amount\": 200,\n        \"percentage\": 7.55,\n        \"transaction_count\": 10,\n        \"trend\": \"increasing\"\n      }\n    ],\n    \"trends\": {\n      \"month_over_month_change\": 18.56,\n      \"year_over_year_change\": null,\n      \"spending_trajectory\": \"increasing\"\n    },\n    \"comparisons\": {\n      \"vs_previous_period\": {\n        \"difference_amount\": 250,\n        \"difference_percentage\": 10.42,\n        \"categories_increased\": [\n          \"Dining\",\n          \"Transportation\",\n          \"Entertainment\"\n        ],\n        \"categories_decreased\": [\n          \"Shopping\"\n        ]\n      }\n    },\n    \"top_merchants\": [\n      {\n        \"merchant\": \"Restaurant A\",\n        \"total_spent\": 300,\n        \"transaction_count\": 3\n      },\n      {\n        \"merchant\": \"Transport Co\",\n        \"total_spent\": 250,\n        \"transaction_count\": 4\n      },\n      {\n        \"merchant\": \"Retail Planet\",\n        \"total_spent\": 200,\n        \"transaction_count\": 2\n      }\n    ],\n    \"insights\": [\n      \"Dining expenses have increased significantly this month compared to the last month.\",\n      \"There is a notable increase in transportation costs, which may indicate a change in commuting patterns.\",\n      \"Entertainment spending is up, suggesting a trend towards more leisure activities.\"\n    ],\n    \"recommendations\": [\n      \"Consider reviewing dining expenditures to identify savings opportunities.\",\n      \"Explore alternative transportation methods to optimize costs.\",\n      \"Monitor entertainment activities to ensure they align with budget goals.\"\n    ]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Insights Generator Agent\",\n    \"timestamp\": \"2023-10-21T15:30:00Z\"\n  }\n}"
+}
